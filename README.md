@@ -89,7 +89,11 @@ rule     : if it runs twice, script it
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dahsjs198&bg_color=00000000&color=8A94A6&line=7CFF6B&point=8B7CFF&area=true&area_color=35E6C5&hide_border=true&custom_title=Activity" alt="activity"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dahsjs198&theme=github_dark" alt="summary"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dahsjs198&repo=vizitki&hide_border=true&bg_color=00000000&title_color=7CFF6B&text_color=8A94A6&icon_color=35E6C5" alt="vizitki"/>
 </div>
 
 <div align="center">
