@@ -1,0 +1,15 @@
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+# env / secrets
+.env
+.env.*
+*.pem
+*.key

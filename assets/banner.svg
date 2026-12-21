@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="dahsjs198">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7CFF6B"/>
+      <stop offset="52%" stop-color="#35E6C5"/>
+      <stop offset="100%" stop-color="#8B7CFF"/>
+    </linearGradient>
+
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7CFF6B" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#35E6C5" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="glowLime" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7CFF6B" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#7CFF6B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B7CFF" stop-opacity=".24"/>
+      <stop offset="100%" stop-color="#8B7CFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#35E6C5" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7CFF6B" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#35E6C5" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".032" stroke-width="1"/>
+    </pattern>
+
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <!-- base -->
+  <rect width="1200" height="320" fill="#06080B"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect x="-140" y="-180" width="520" height="520" fill="url(#glowLime)">
+    <animate attributeName="opacity" values=".75;1;.75" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="860" y="-40" width="480" height="480" fill="url(#glowViolet)">
+    <animate attributeName="opacity" values="1;.7;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- scanning highlight -->
+  <rect y="0" width="3" height="320" fill="url(#scan)" opacity=".10">
+    <animate attributeName="x" values="-20;1220" dur="11s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- mark -->
+  <g>
+    <rect x="64" y="100" width="96" height="96" rx="26" fill="#7CFF6B" fill-opacity=".055" stroke="#7CFF6B" stroke-opacity=".28"/>
+    <rect x="64" y="100" width="96" height="96" rx="26" fill="none" stroke="url(#brand)" stroke-opacity=".55" stroke-dasharray="26 220">
+      <animate attributeName="stroke-dashoffset" values="0;-246" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <g fill="none" stroke="url(#brand)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M112 176 V120"/>
+      <path d="M112 160 H92 V134"/>
+      <path d="M112 148 H132 V122"/>
+    </g>
+    <circle cx="132" cy="122" r="3.4" fill="#7CFF6B" filter="url(#soft)" opacity=".9">
+      <animate attributeName="opacity" values=".4;1;.4" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- wordmark -->
+  <text x="192" y="172" font-family="'Segoe UI Semibold','Segoe UI',Inter,Helvetica,Arial,sans-serif"
+        font-size="76" font-weight="800" letter-spacing="-2.2" fill="url(#brand)">dahsjs198</text>
+  <text x="196" y="210" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif"
+        font-size="14.5" font-weight="600" letter-spacing="4.6" fill="#78849A">DEVELOPER &#183; TOOLS &#183; AUTOMATION</text>
+
+  <!-- rule -->
+  <rect x="64" y="248" width="1072" height="1" fill="url(#rule)"/>
+
+  <!-- ticker line under rule -->
+  <g font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="12" fill="#4E5A6E" letter-spacing="2.4">
+    <text x="64" y="286">$ whoami</text>
+    <text x="176" y="286" fill="#8B97AB">damir</text>
+    <text x="64" y="308" fill="#2C3646">// build it, break it, understand it, ship it</text>
+  </g>
+
+  <!-- orbit -->
+  <g>
+    <circle cx="1030" cy="158" r="78" fill="none" stroke="#18202C"/>
+    <circle cx="1030" cy="158" r="54" fill="none" stroke="#18202C" stroke-dasharray="3 8"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 1030 158" to="360 1030 158" dur="20s" repeatCount="indefinite"/>
+      <circle cx="1030" cy="80" r="3.6" fill="#7CFF6B"/>
+      <circle cx="1084" cy="158" r="2.6" fill="#8B7CFF"/>
+      <circle cx="1030" cy="236" r="2" fill="#35E6C5" opacity=".8"/>
+    </g>
+    <circle cx="1030" cy="158" r="26" fill="none" stroke="#7CFF6B" stroke-opacity=".35">
+      <animate attributeName="r" values="26;34;26" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values=".35;.08;.35" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="158" r="2.4" fill="#35E6C5"/>
+  </g>
+</svg>
